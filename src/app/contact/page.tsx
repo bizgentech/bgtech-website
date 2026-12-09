@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Mail, Phone, MapPin, Clock, MessageCircle, CalendarClock } from 'lucide-react'
+import { Mail, MapPin, Clock, MessageCircle, CalendarClock } from 'lucide-react'
 import HeroBackground from '@/components/HeroBackground'
 
 const inputClass =
@@ -262,8 +262,7 @@ export default function ContactPage() {
                 <div className="space-y-5">
                   {[
                     { icon: Mail, color: 'text-primary-blue', label: 'Email', content: <a href="mailto:info@bgtecnologies.com" className="text-slate-300 hover:text-white text-sm transition-colors">info@bgtecnologies.com</a> },
-                    { icon: Phone, color: 'text-primary-blue', label: 'Phone', content: <a href="tel:+17869783032" className="text-slate-300 hover:text-white text-sm transition-colors">+1 (786) 978-3032</a> },
-                    { icon: MessageCircle, color: 'text-success', label: 'WhatsApp', content: <a href="https://wa.me/17548021063" className="text-slate-300 hover:text-white text-sm transition-colors">+1 (754) 802-1063</a> },
+                    { icon: MessageCircle, color: 'text-success', label: 'WhatsApp', content: <a href="https://wa.me/17542950039" className="text-slate-300 hover:text-white text-sm transition-colors">+1 (754) 295-0039</a> },
                     { icon: MapPin, color: 'text-primary-blue', label: 'Location', content: <p className="text-slate-300 text-sm">150 S Bryan Rd<br />Dania Beach, FL 33004<br />Florida, USA</p> },
                     { icon: Clock, color: 'text-primary-blue', label: 'Office Hours', content: <p className="text-slate-300 text-sm">Mon – Fri: 9 AM – 6 PM EST<br />Weekends: By appointment</p> },
                   ].map(({ icon: Icon, color, label, content }) => (

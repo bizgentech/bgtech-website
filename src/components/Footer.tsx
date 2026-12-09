@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { Linkedin, Twitter, Github, Facebook, Mail, Phone, MapPin, MessageCircle } from 'lucide-react'
+import { Linkedin, Twitter, Github, Facebook, Mail, MapPin, MessageCircle } from 'lucide-react'
 
 const quickLinks = [
   { label: 'Home', href: '/' },
@@ -112,20 +112,11 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+17869783032"
-                  className="flex items-start gap-2.5 text-sm text-white/60 transition-colors hover:text-white"
-                >
-                  <Phone size={15} className="mt-0.5 flex-shrink-0 text-vibrant-cyan" />
-                  +1 (786) 978-3032
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://wa.me/17548021063"
+                  href="https://wa.me/17542950039"
                   className="flex items-start gap-2.5 text-sm text-white/60 transition-colors hover:text-white"
                 >
                   <MessageCircle size={15} className="mt-0.5 flex-shrink-0 text-success" />
-                  WhatsApp: +1 (754) 802-1063
+                  WhatsApp: +1 (754) 295-0039
                 </a>
               </li>
               <li>
